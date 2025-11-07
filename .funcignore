@@ -1,0 +1,11 @@
+.git*
+.vscode
+.vs
+local.settings.json
+test
+.funcignore
+*.md
+*.backup
+obj/
+bin/Debug/
+Resources/
